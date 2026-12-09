@@ -1,0 +1,8 @@
+weights/
+data/
+Dataset/
+*.zip
+__pycache__/
+.venv/
+*.part
+.DS_Store
