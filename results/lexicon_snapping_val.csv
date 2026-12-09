@@ -1,0 +1,5 @@
+lexicon,snap,exact,harm
+covers every val name,off,0.716,0.103
+covers every val name,<=25% edits (default),0.78,0.121
+missing the val names (like our stand-in on test),off,0.716,0.103
+missing the val names (like our stand-in on test),<=25% edits (default),0.707,0.148

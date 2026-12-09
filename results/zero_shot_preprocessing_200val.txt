@@ -1,0 +1,7 @@
+qwen35_fix.jsonl            n=200 exact=0.235 harm=0.025 nonword_err=0.740 CER=0.421 [('mi
+qwen35_raw.jsonl            n=200 exact=0.170 harm=0.020 nonword_err=0.810 CER=0.605 [('Re
+qwen3vl_canvas.jsonl        n=200 exact=0.290 harm=0.025 nonword_err=0.685 CER=0.370 [('mi
+qwen3vl_fix.jsonl           n=200 exact=0.265 harm=0.030 nonword_err=0.705 CER=0.377 [('mi
+qwen3vl_raw.jsonl           n=200 exact=0.195 harm=0.020 nonword_err=0.785 CER=0.593 [('Re
+trocr_fix.jsonl             n=200 exact=0.175 harm=0.020 nonword_err=0.805 CER=0.383 [('le
+trocr_raw.jsonl             n=200 exact=0.185 harm=0.030 nonword_err=0.785 CER=0.400 [('mi

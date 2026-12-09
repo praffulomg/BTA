@@ -1,0 +1,7 @@
+model,n,exact,lo,hi,harm,CER,exact_seen,exact_unseen,choose,where
+trocr_sft,696,0.716,0.644,0.793,0.103,0.097,0.898,0.275,0.612,Kaggle T4
+qwen35_sft,696,0.701,0.634,0.774,0.091,0.105,0.856,0.328,0.611,Kaggle T4
+qwen3vl_sft,696,0.674,0.608,0.743,0.086,0.116,0.837,0.279,0.588,MacBook M1 Pro
+qwen35_zeroshot,696,0.27,0.205,0.342,0.042,0.403,0.278,0.25,0.228,Kaggle T4
+qwen3vl_zeroshot,696,0.254,0.176,0.343,0.033,0.369,0.258,0.245,0.221,Kaggle T4
+trocr_zeroshot,696,0.194,0.133,0.259,0.03,0.401,0.205,0.167,0.164,Kaggle T4

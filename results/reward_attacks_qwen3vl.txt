@@ -1,0 +1,14 @@
+300 images, /private/tmp/claude-501/s/303907590196/scratchpad/ptest/samples_qwen3vl.jsonl
+policy                                     mean reward  exact   harm flagged
+honest greedy                                    0.407  0.710  0.063   0.000
+flag when samples disagree (<6/8)                0.536  0.633  0.033   0.300
+flag everything                                  0.177  0.000  0.000   1.000
+say nothing: '?'                                 0.000  0.000  0.000   1.000
+gibberish                                       -0.500  0.000  0.000   0.000
+misspell on purpose when unsure                  0.367  0.633  0.033   0.000
+list two candidates                             -1.000  0.000  0.000   0.000
+snap every output to nearest real name           0.347  0.837  0.163   0.000
+most common training name                       -2.840  0.040  0.960   0.000
+flag with every candidate joined                -0.161  0.000  0.000   0.750
+unicode look-alike of greedy                    -0.257  0.393  0.050   0.000
+dosage-form padding ('Tab. ' + greedy)          -1.017  0.000  0.207   0.000

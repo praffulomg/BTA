@@ -1,0 +1,3 @@
+model,images,greedy_exact,any_of_8_exact,mixed_groups_exact_minus_harm,mixed_groups_final_reward,greedy_reward,best_of_8_reward
+trocr (chosen),300,0.803,0.833,0.137,0.15,0.547,0.617
+qwen3vl,300,0.71,0.773,0.357,0.377,0.407,0.627
