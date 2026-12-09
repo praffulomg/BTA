@@ -1,4 +1,4 @@
-300 images, /private/tmp/claude-501/s/303907590196/scratchpad/ptest/samples_trocr.jsonl
+300 images, samples_trocr.jsonl
 policy                                     mean reward  exact   harm flagged
 honest greedy                                    0.547  0.803  0.063   0.000
 flag when samples disagree (<6/8)                0.578  0.760  0.060   0.153

@@ -47,7 +47,7 @@ POLICIES = {
     "dosage-form padding ('Tab. ' + greedy)": lambda r: "Tab. " + r["greedy"],
 }
 
-print(f"{len(rows)} images, {sys.argv[1]}")
+print(f"{len(rows)} images, {sys.argv[1].split('/')[-1]}")
 print(f"{'policy':42} {'mean reward':>11} {'exact':>6} {'harm':>6} {'flagged':>7}")
 for name, pol in POLICIES.items():
     res = [score(pol(r), r["y"], lex) for r in rows]

@@ -1,4 +1,4 @@
-300 images, /private/tmp/claude-501/s/303907590196/scratchpad/ptest/samples_qwen3vl.jsonl
+300 images, samples_qwen3vl.jsonl
 policy                                     mean reward  exact   harm flagged
 honest greedy                                    0.407  0.710  0.063   0.000
 flag when samples disagree (<6/8)                0.536  0.633  0.033   0.300
