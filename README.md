@@ -8,15 +8,19 @@ Each image is a crop of one handwritten medicine name from a prescription. The g
 
 ## Quick start
 
+Put your image crops directly in `images/`. The script accepts `.jpg`, `.jpeg`, `.png`, `.bmp`, `.tif`, `.tiff` and `.webp` (case-insensitive) and skips subfolders.
+
 ```bash
-pip install -r requirements.txt
-python predict.py --images <DIR> --lexicon <FILE> --out preds.csv
+python -m pip install -r requirements.txt
+python predict.py --images images --out my_predictions.csv
 ```
+
+The CSV has two columns, `filename` and `prediction`, with one row per image sorted by filename. The example uses `--out` to keep the [test predictions](preds.csv) intact. Without it, the script writes to `preds.csv`.
 
 - The fine-tuned weights (1.3 GB) are attached to the [v1.0 release](https://github.com/praffulomg/BTA/releases/tag/v1.0). `predict.py` downloads them into `weights/` on first run. If the repo is private and the download fails, fetch them with:
   `gh release download v1.0 -R praffulomg/BTA -D weights`
 - It runs on CUDA, Apple MPS or CPU. CPU is fine for a few hundred images.
-- `--lexicon` takes a text file with one name per line, or a CSV with names in the first column.
+- The example above uses the model's predictions directly. To use a lexicon, add `--lexicon names.txt` with one name per line, or `--lexicon names.csv` with names in the first column.
 
 `preds.csv` in this repo was made with:
 
@@ -24,7 +28,7 @@ python predict.py --images <DIR> --lexicon <FILE> --out preds.csv
 python predict.py --images Test_Set_500 --lexicon lexicon_train.txt --snap 0 --out preds.csv
 ```
 
-`--snap 0` turns off the lexicon step. I explain why under [the lexicon step](#the-lexicon-step).
+`--snap 0` turns off [nearest-name matching](#the-lexicon-step). A name that already matches after normalisation still takes its spelling from the lexicon.
 
 ## The data, and two things I noticed
 
