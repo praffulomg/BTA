@@ -75,6 +75,8 @@ def main():
     ap.add_argument("--snap", type=float, default=0.25, help="max edits as a share of length; 0 turns snapping off")
     ap.add_argument("--batch", type=int, default=16)
     a = ap.parse_args()
+    if a.batch <= 0:
+        ap.error("--batch must be a positive integer")
 
     dev = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
     ensure_weights(Path(a.weights))
